@@ -1,0 +1,23 @@
+# Individual survey responses and generated output
+/data/
+/tables/
+/figures/
+*.sav
+*.csv
+*.xlsx
+*.zip
+*.rar
+*.pdf
+*.tex
+*.html
+*.ipynb
+
+# Local configuration
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env*
+.idea/
+.vscode/
+.DS_Store
